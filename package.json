@@ -1,0 +1,17 @@
+{
+  "name": "clawshield",
+  "version": "0.1.0",
+  "description": "Universal Emergency Triage Agent — OpenClaw Hackathon 2026",
+  "main": "src/bot/index.js",
+  "scripts": {
+    "dev": "node src/bot/index.js",
+    "start": "node src/bot/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "@anthropic-ai/sdk": "^0.30.0"
+  },
+  "devDependencies": {},
+  "author": "Ibrahim",
+  "license": "MIT"
+}
