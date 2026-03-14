@@ -1,4 +1,6 @@
-node_modules/
-config/.env
+venv/
+__pycache__/
+*.pyc
+.env
 .DS_Store
 *.log
